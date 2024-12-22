@@ -10,8 +10,7 @@ RxPlanner helps you stay on top of your health so you can walk into your next do
 ### What problem does it solve?
 - RxPlanner addresses the issue of missed dosages and forgotten refills by providing timely notifications and reminders.
 
-### What did you learn?
-- *(Feel free to personalize this! Below is a placeholder.)*  
+### What did you learn? 
   - How to integrate prescription photo analysis with scheduling features  
   - Best practices for building a seamless user experience in Flask and React  
   - Effective teamwork and problem-solving during a fast-paced hackathon
@@ -73,11 +72,9 @@ RxPlanner helps you stay on top of your health so you can walk into your next do
 ## Usage
 
 - After setting up both the Flask backend and the React front-end, the application allows you to:
-  1. **Upload a Prescription**: Take a photo of your prescription and upload it so RxPlanner can parse the details (powered by Tesseract or similar OCR libraries).
+  1. **Upload a Prescription**: Take a photo of your prescription and upload it so RxPlanner can parse the details (powered by Tesseract's python library pytesseract).
   2. **Schedule Reminders**: Automatically set notifications for dosage times and refill reminders.
   3. **Stay Organized**: Keep track of your current prescriptions and upcoming refill dates in a centralized dashboard.
-
-*(If you have or create screenshots, this is where you would embed them. For now, you can simply describe the usage flow.)*
 
 ## Roadmap
 
@@ -91,7 +88,7 @@ RxPlanner helps you stay on top of your health so you can walk into your next do
   - [OpenAI](https://openai.com/)
   - [React](https://reactjs.org/)
   - [React Router DOM](https://reactrouter.com/)
-  - [Tesseract.js](https://tesseract.projectnaptha.com/) or a Python-based OCR solution
+  - [Tesseract.js]([https://tesseract.projectnaptha.com/](https://pypi.org/project/pytesseract/))
   - [PIL (Pillow)](https://pillow.readthedocs.io/en/stable/)
   - [NumPy](https://numpy.org/)
   - [Flask](https://flask.palletsprojects.com/)
@@ -101,16 +98,10 @@ RxPlanner helps you stay on top of your health so you can walk into your next do
 
 ## License
 
-*(Choose a license that best suits your project. For more details, visit [choosealicense.com](https://choosealicense.com/).)*
-
-This project is currently unlicensed. You can add a license file at any time.
+This project is currently unlicensed.
 
 ## Common Issues
 
 - **Port Conflicts**: If Flask and Vite are running on ports already in use, edit their configurations to run on alternate ports to avoid collision.
-
-## Additional Info
-
-- **Hackathon Participation**: This project was developed (or is being developed) during **Hackathon Cornell Big Red Hacks 2024**.
 
 ---
